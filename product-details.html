@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Product details page" />
+  <title>Product Details - Ecommerce</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <i class="fas fa-shopping-bag"></i>
+      <span>Brand</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search">
+      <select id="categorySelect">
+        <option value="all">All category</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+        <option value="home">Home & Outdoor</option>
+        <option value="sports">Sports</option>
+      </select>
+      <button id="searchBtn" aria-label="Search">Search</button>
+    </div>
+
+    <div class="header-icons">
+      <div class="icon-item" id="profileBtn">
+        <i class="far fa-user"></i>
+        <span>Profile</span>
+      </div>
+      <div class="icon-item" id="messageBtn">
+        <i class="far fa-envelope"></i>
+        <span>Message</span>
+        <span class="badge">3</span>
+      </div>
+      <div class="icon-item" id="ordersBtn">
+        <i class="fas fa-box"></i>
+        <span>Orders</span>
+      </div>
+      <div class="icon-item cart-icon" id="cartBtn">
+        <i class="fas fa-shopping-cart"></i>
+        <span>My cart</span>
+        <span class="badge cart-count">0</span>
+      </div>
+      <div class="header-dropdowns">
+        <select class="lang-select">
+          <option>English, USD</option>
+        </select>
+        <select class="ship-select">
+          <option>Ship to</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="nav-link">All category</a>
+    <a href="#deals" class="nav-link">Hot offers</a>
+    <a href="products.html" class="nav-link">Gift boxes</a>
+    <a href="products.html" class="nav-link">Projects</a>
+    <a href="products.html" class="nav-link">Menu item</a>
+    <a href="#" class="nav-link">Help</a>
+  </div>
+</nav>
+
+<!-- ================= BREADCRUMBS ================= -->
+<div class="breadcrumbs">
+  <div class="container">
+    <a href="index.html">Home</a>
+    <span class="separator">></span>
+    <a href="products.html">Electronics</a>
+    <span class="separator">></span>
+    <a href="products.html">Cameras</a>
+    <span class="separator">></span>
+    <span class="current">GoPro HERO6 4K Action Camera</span>
+  </div>
+</div>
+
+<!-- ================= PRODUCT DETAILS ================= -->
+<section class="product-details-page">
+  <div class="container">
+    <div class="product-details-wrapper">
+      <!-- Left: Product Images -->
+      <div class="product-images-section">
+        <div class="main-product-image">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="GoPro HERO6 4K Action Camera" id="mainImage">
+        </div>
+        <div class="product-thumbnails">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=150" alt="Thumbnail 1" class="thumbnail active" onclick="changeMainImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=150" alt="Thumbnail 2" class="thumbnail" onclick="changeMainImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=150" alt="Thumbnail 3" class="thumbnail" onclick="changeMainImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=150" alt="Thumbnail 3" class="thumbnail" onclick="changeMainImage(this.src)">
+        </div>
+      </div>
+
+      <!-- Right: Product Info -->
+      <div class="product-info-section">
+        <h1 class="product-title">GoPro HERO6 4K Action Camera - Black</h1>
+        
+        <div class="product-rating-section">
+          <div class="stars-filled">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-value">4.5</span>
+          <span class="rating-count">(120 reviews)</span>
+        </div>
+
+        <div class="product-price-section">
+          <span class="current-price">$99.50</span>
+          <span class="old-price">$1128.00</span>
+          <span class="discount-badge">-91%</span>
+        </div>
+
+        <div class="product-description">
+          <p>Experience the ultimate in action photography with the GoPro HERO6 4K Action Camera. This powerful camera captures stunning 4K video and 12MP photos, perfect for capturing your adventures in incredible detail.</p>
+          <ul>
+            <li>4K video recording at 60fps</li>
+            <li>12MP photo capture</li>
+            <li>Waterproof up to 33ft (10m)</li>
+            <li>Voice control and touch display</li>
+            <li>Advanced image stabilization</li>
+          </ul>
+        </div>
+
+        <div class="product-options">
+          <div class="option-group">
+            <label>Color:</label>
+            <div class="color-options">
+              <button class="color-option active" data-color="black" style="background: #000;"></button>
+              <button class="color-option" data-color="silver" style="background: #c0c0c0;"></button>
+              <button class="color-option" data-color="blue" style="background: #0066cc;"></button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label>Quantity:</label>
+            <div class="quantity-selector">
+              <button class="qty-btn" onclick="changeQuantity(-1)">-</button>
+              <input type="number" id="quantity" value="1" min="1" max="10">
+              <button class="qty-btn" onclick="changeQuantity(1)">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-actions">
+          <button class="btn-add-to-cart" onclick="addToCartFromDetails()">
+            <i class="fas fa-shopping-cart"></i>
+            Add to Cart
+          </button>
+          <button class="btn-wishlist">
+            <i class="far fa-heart"></i>
+            Add to Wishlist
+          </button>
+        </div>
+
+        <div class="product-meta-info">
+          <div class="meta-item">
+            <i class="fas fa-truck"></i>
+            <span>Free shipping on orders over $50</span>
+          </div>
+          <div class="meta-item">
+            <i class="fas fa-undo"></i>
+            <span>30-day return policy</span>
+          </div>
+          <div class="meta-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>1-year warranty included</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Tabs -->
+    <div class="product-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" onclick="showTab('description')">Description</button>
+        <button class="tab-btn" onclick="showTab('specifications')">Specifications</button>
+        <button class="tab-btn" onclick="showTab('reviews')">Reviews</button>
+      </div>
+
+      <div class="tab-content active" id="description">
+        <h3>Product Description</h3>
+        <p>The GoPro HERO6 4K Action Camera is the perfect companion for your adventures. Whether you're skiing down a mountain, surfing waves, or exploring new destinations, this camera captures every moment in stunning 4K quality.</p>
+        <p>With advanced image stabilization, your videos will be smooth and professional-looking, even in the most challenging conditions. The waterproof design means you can take it anywhere, from underwater to mountaintops.</p>
+      </div>
+
+      <div class="tab-content" id="specifications">
+        <h3>Technical Specifications</h3>
+        <table class="specs-table">
+          <tr>
+            <td>Video Resolution</td>
+            <td>4K at 60fps, 1080p at 240fps</td>
+          </tr>
+          <tr>
+            <td>Photo Resolution</td>
+            <td>12MP</td>
+          </tr>
+          <tr>
+            <td>Waterproof</td>
+            <td>Up to 33ft (10m) without housing</td>
+          </tr>
+          <tr>
+            <td>Battery Life</td>
+            <td>Up to 2 hours of recording</td>
+          </tr>
+          <tr>
+            <td>Storage</td>
+            <td>MicroSD card (up to 128GB)</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="tab-content" id="reviews">
+        <h3>Customer Reviews</h3>
+        <div class="review-item">
+          <div class="review-header">
+            <strong>John Doe</strong>
+            <div class="review-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <p>Excellent camera! The 4K quality is amazing and the stabilization works perfectly.</p>
+        </div>
+        <div class="review-item">
+          <div class="review-header">
+            <strong>Jane Smith</strong>
+            <div class="review-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+          <p>Great value for money. The waterproof feature is a game-changer!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RELATED PRODUCTS ================= -->
+<section class="related-products">
+  <div class="container">
+    <h2 class="section-title">Related Products</h2>
+    <div class="category-products">
+      <a href="product-details.html" class="product-card" data-product-id="19">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300" alt="Canon Camera">
+        </div>
+        <div class="product-info">
+          <h3>Canon Camera EOS 2000</h3>
+          <p class="product-price">From USD 89</p>
+        </div>
+      </a>
+      <a href="product-details.html" class="product-card" data-product-id="20">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300" alt="Laptop">
+        </div>
+        <div class="product-info">
+          <h3>Laptop Pro 15"</h3>
+          <p class="product-price">From USD 340</p>
+        </div>
+      </a>
+      <a href="product-details.html" class="product-card" data-product-id="21">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones">
+        </div>
+        <div class="product-info">
+          <h3>Wireless Headphones</h3>
+          <p class="product-price">From USD 10</p>
+        </div>
+      </a>
+      <a href="product-details.html" class="product-card" data-product-id="22">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Smartwatch">
+        </div>
+        <div class="product-info">
+          <h3>Smartwatch Pro</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">
+          <i class="fas fa-shopping-bag"></i>
+          <span>Brand</span>
+        </div>
+        <p>Best information about the company gies here but now lorem ipsum is</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Partnership</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For users</h4>
+        <ul>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get app</h4>
+        <ul>
+          <li><a href="#"><i class="fab fa-apple"></i> Download on the App Store</a></li>
+          <li><a href="#"><i class="fab fa-google-play"></i> GET IT ON Google Play</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© 2023 Ecommerce.</p>
+      <div class="footer-lang">
+        <select>
+          <option>English</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>Shopping Cart</h3>
+    <button class="cart-close" id="cartClose">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <strong>Total: $<span id="cartTotal">0.00</span></strong>
+    </div>
+    <button class="btn-checkout">Checkout</button>
+  </div>
+</div>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+<script>
+  function changeMainImage(src) {
+    document.getElementById('mainImage').src = src.replace('w=150', 'w=600');
+    document.querySelectorAll('.thumbnail').forEach(thumb => thumb.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+
+  function changeQuantity(change) {
+    const qtyInput = document.getElementById('quantity');
+    let currentQty = parseInt(qtyInput.value);
+    currentQty += change;
+    if (currentQty < 1) currentQty = 1;
+    if (currentQty > 10) currentQty = 10;
+    qtyInput.value = currentQty;
+  }
+
+  function showTab(tabName) {
+    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    document.getElementById(tabName).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  function addToCartFromDetails() {
+    const product = {
+      id: 'gopro-hero6',
+      name: 'GoPro HERO6 4K Action Camera - Black',
+      price: 99.50,
+      quantity: parseInt(document.getElementById('quantity').value),
+      image: document.getElementById('mainImage').src
+    };
+    if (typeof addToCartFunction === 'function') {
+      addToCartFunction(product);
+    }
+  }
+</script>
+</body>
+</html>

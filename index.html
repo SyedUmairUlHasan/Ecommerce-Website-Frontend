@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern ecommerce platform for electronics, home goods, and more" />
+  <title>Ecommerce - Shop Latest Trends</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container">
+      <div class="logo">
+      <i class="fas fa-shopping-bag"></i>
+      <span>Brand</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search">
+      <select id="categorySelect">
+        <option value="all">All category</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+        <option value="home">Home & Outdoor</option>
+        <option value="sports">Sports</option>
+      </select>
+        <button id="searchBtn" aria-label="Search">Search</button>
+    </div>
+
+    <div class="header-icons">
+      <div class="icon-item" id="profileBtn">
+        <i class="far fa-user"></i>
+        <span>Profile</span>
+      </div>
+      <div class="icon-item" id="messageBtn">
+        <i class="far fa-envelope"></i>
+        <span>Message</span>
+        <span class="badge">3</span>
+      </div>
+      <div class="icon-item" id="ordersBtn">
+        <i class="fas fa-box"></i>
+        <span>Orders</span>
+      </div>
+      <div class="icon-item cart-icon" id="cartBtn">
+        <i class="fas fa-shopping-cart"></i>
+        <span>My cart</span>
+        <span class="badge cart-count">0</span>
+      </div>
+      <div class="header-dropdowns">
+        <select class="lang-select">
+          <option>English, USD</option>
+        </select>
+        <select class="ship-select">
+          <option>Ship to</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="nav-link active">All category</a>
+    <a href="#deals" class="nav-link">Hot offers</a>
+    <a href="products.html" class="nav-link">Gift boxes</a>
+    <a href="products.html" class="nav-link">Projects</a>
+    <a href="products.html" class="nav-link">Menu item</a>
+    <a href="#" class="nav-link">Help</a>
+  </div>
+</nav>
+
+<!-- ================= TOP SECTION ================= -->
+<section class="top-section">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <ul class="category-list">
+      <li class="category-item active" data-category="automobiles">
+        <a href="products.html"><span>Automobiles</span></a>
+      </li>
+      <li class="category-item" data-category="clothing">
+        <a href="products.html"><span>Clothes and wear</span></a>
+      </li>
+      <li class="category-item" data-category="home">
+        <a href="products.html"><span>Home interiors</span></a>
+      </li>
+      <li class="category-item" data-category="tech">
+        <a href="products.html"><span>Computer and tech</span></a>
+      </li>
+      <li class="category-item" data-category="tools">
+        <a href="products.html"><span>Tools, equipments</span></a>
+      </li>
+      <li class="category-item" data-category="sports">
+        <span>Sports and outdoor</span>
+      </li>
+      <li class="category-item" data-category="pets">
+        <span>Animal and pets</span>
+      </li>
+      <li class="category-item" data-category="machinery">
+        <span>Machinery tools</span>
+      </li>
+      <li class="category-item" data-category="more">
+        <span>More category</span>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- HERO + RIGHT CARDS -->
+  <div class="hero-wrapper">
+
+<div class="hero-banner">
+  <div class="hero-text">
+    <h1>Latest trending<br><span>Electronic items</span></h1>
+    <button>Learn more</button>
+  </div>
+
+  <img 
+    src="bg_banner.png" 
+    alt="Electronics"
+    class="hero-img"
+  />
+</div>
+
+    <!-- RIGHT CARDS -->
+    <div class="hero-cards">
+
+      <div class="hero-card user-card">
+        <p><strong>Hi, user</strong><br>let's get started</p>
+        <button class="btn-primary">Join now</button>
+        <a href="#" class="card-link">Log in</a>
+      </div>
+
+      <div class="hero-card discount-card">
+        <p>Get US $10 off<br>with a new supplier</p>
+      </div>
+
+      <div class="hero-card quote-card">
+        <p>Send quotes with<br>supplier preferences</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEALS ================= -->
+<section class="deals" id="deals">
+  <div class="container">
+    <div class="deals-header">
+    <h2 class="section-title">Deals and offers</h2>
+
+      <div class="timer" id="countdownTimer">
+        <div class="timer-item">
+          <span class="timer-value" id="days">04</span>
+          <small>Days</small>
+        </div>
+        <span class="timer-separator">:</span>
+        <div class="timer-item">
+          <span class="timer-value" id="hours">13</span>
+          <small>Hour</small>
+        </div>
+        <span class="timer-separator">:</span>
+        <div class="timer-item">
+          <span class="timer-value" id="minutes">34</span>
+          <small>Min</small>
+        </div>
+        <span class="timer-separator">:</span>
+        <div class="timer-item">
+          <span class="timer-value" id="seconds">56</span>
+          <small>Sec</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="deal-items">
+      <div class="deal-card">
+        <div class="deal-image">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=150" alt="Smart watches">
+        </div>
+        <div class="deal-info">
+          <span class="deal-name">Smart watches</span>
+          <span class="discount-badge">-25%</span>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-image">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=150" alt="Laptops">
+        </div>
+        <div class="deal-info">
+          <span class="deal-name">Laptops</span>
+          <span class="discount-badge">-15%</span>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-image">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244b32a?w=150" alt="GoPro cameras">
+        </div>
+        <div class="deal-info">
+          <span class="deal-name">GoPro cameras</span>
+          <span class="discount-badge">-40%</span>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=150" alt="Headphones">
+        </div>
+        <div class="deal-info">
+          <span class="deal-name">Headphones</span>
+          <span class="discount-badge">-25%</span>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-image">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244b32a?w=150" alt="Canon cameras">
+        </div>
+        <div class="deal-info">
+          <span class="deal-name">Canon camreras</span>
+          <span class="discount-badge">-25%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOME & OUTDOOR ================= -->
+<section class="category-row home-outdoor">
+  <div class="container">
+    <div class="category-header">
+      <h2>Home and outdoor</h2>
+      <a href="products.html" class="source-btn">Source now</a>
+    </div>
+    <div class="category-products">
+      <a href="products.html" class="product-card" data-product-id="1">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300" alt="Soft chairs">
+        </div>
+        <div class="product-info">
+          <h3>Soft chairs</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="2">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=300" alt="Sofa & chair">
+        </div>
+        <div class="product-info">
+          <h3>Sofa & chair</h3>
+          <p class="product-price">From USD 10</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="3">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=300" alt="Kitchen dishes">
+        </div>
+        <div class="product-info">
+          <h3>Kitchen dishes</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="4">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1517668808823-f9c75b0b8c0a?w=300" alt="Coffee maker">
+        </div>
+        <div class="product-info">
+          <h3>Coffee maker</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="4b">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300" alt="Kitchen mixer">
+        </div>
+        <div class="product-info">
+          <h3>Kitchen mixer</h3>
+          <p class="product-price">From USD 100</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="4c">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1517668808823-f9c75b0b8c0a?w=300" alt="Blenders">
+        </div>
+        <div class="product-info">
+          <h3>Blenders</h3>
+          <p class="product-price">From USD 13</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="4d">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=300" alt="Home appliance">
+        </div>
+        <div class="product-info">
+          <h3>Home appliance</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="4e">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1517668808823-f9c75b0b8c0a?w=300" alt="Coffee maker">
+        </div>
+        <div class="product-info">
+          <h3>Coffee maker</h3>
+          <p class="product-price">From USD 8.50</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONSUMER ELECTRONICS ================= -->
+<section class="category-row electronics">
+  <div class="container">
+    <div class="category-header">
+      <h2>Consumer electronics and gadgets</h2>
+      <button class="source-btn">Source now</button>
+    </div>
+    <div class="category-products">
+      <a href="products.html" class="product-card" data-product-id="5">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Smart watches">
+        </div>
+        <div class="product-info">
+          <h3>Smart watches</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </a>
+      <a href="products.html" class="product-card" data-product-id="6">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244b32a?w=300" alt="Cameras">
+        </div>
+        <div class="product-info">
+          <h3>Cameras</h3>
+          <p class="product-price">From USD 89</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="7">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones">
+        </div>
+        <div class="product-info">
+          <h3>Headphones</h3>
+          <p class="product-price">From USD 10</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="8">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1609004555499-0c0a0e0e8bbf?w=300" alt="Electric kettle">
+        </div>
+        <div class="product-info">
+          <h3>Electric kettle</h3>
+          <p class="product-price">From USD 26</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="8b">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Gaming set">
+        </div>
+        <div class="product-info">
+          <h3>Gaming set</h3>
+          <p class="product-price">From USD 35</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="8c">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300" alt="Laptops & PC">
+        </div>
+        <div class="product-info">
+          <h3>Laptops & PC</h3>
+          <p class="product-price">From USD 340</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="8d">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Smartphones">
+        </div>
+        <div class="product-info">
+          <h3>Smartphones</h3>
+          <p class="product-price">From USD 19</p>
+        </div>
+      </div>
+      <a href="products.html" class="product-card" data-product-id="8e">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1609004555499-0c0a0e0e8bbf?w=300" alt="Electric kattle">
+        </div>
+        <div class="product-info">
+          <h3>Electric kattle</h3>
+          <p class="product-price">From USD 125</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEND QUOTE ================= -->
+<section class="quote-section">
+  <div class="container">
+    <div class="quote-info">
+      <h2>An easy way to send requests to all suppliers</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+
+    <form class="quote-form">
+      <h3>Send quote to suppliers</h3>
+      <input type="text" placeholder="What item you need?" />
+      <textarea placeholder="Type more details"></textarea>
+      <div class="row">
+        <input type="number" placeholder="Quantity" />
+        <select>
+          <option>Pes</option>
+        </select>
+      </div>
+      <button type="submit">Send inquiry</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= RECOMMENDED ================= -->
+<section class="recommended">
+  <div class="container">
+    <h2 class="section-title">Recommended items</h2>
+
+    <div class="products-grid">
+      <a href="products.html" class="product-card" data-product-id="9">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300" alt="T-shirts for men">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$10.30</p>
+          <h3>T-shirts with multiple colors, for men</h3>
+        </div>
+      </a>
+
+      <div class="product-card" data-product-id="10">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300" alt="Jeans bag">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$10.30</p>
+          <h3>Jeans shorts for men blue color</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="11">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headset gaming">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$12.50</p>
+          <h3>Brown winter coat medium size</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="12">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300" alt="Running shoes">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$34.00</p>
+          <h3>Jeans bag for travel for men</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="13">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=300" alt="Wireless mouse">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$99.00</p>
+          <h3>Leather wallet</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="14">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300" alt="Product">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$9.99</p>
+          <h3>Canon camera black, 100x zoom</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="15">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headset">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$8.99</p>
+          <h3>Headset for gaming with mic</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="16">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Smartwatch">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$10.30</p>
+          <h3>Smartwatch silver color modern</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="17">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=300" alt="Product">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$10.30</p>
+          <h3>Blue wallet for men leather metarfial</h3>
+        </div>
+      </div>
+
+      <a href="products.html" class="product-card" data-product-id="18">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1609004555499-0c0a0e0e8bbf?w=300" alt="Kettle">
+        </div>
+        <div class="product-info">
+          <p class="product-price">$80.95</p>
+          <h3>Jeans bag for travel for men</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXTRA SERVICES ================= -->
+<section class="services">
+  <div class="container">
+    <h2 class="section-title">Our extra services</h2>
+    <div class="service-list">
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-industry"></i>
+        </div>
+        <h3>Source from Industry Hubs</h3>
+        <p>Connect with verified suppliers from major industry hubs worldwide</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-palette"></i>
+        </div>
+        <h3>Customize Your Products</h3>
+        <p>Personalize products according to your specific requirements</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3>Fast, reliable shipping</h3>
+        <p>Fast, reliable shipping by ocean or air</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-clipboard-check"></i>
+        </div>
+        <h3>Product monitoring and inspection</h3>
+        <p>Quality assurance with professional inspection services</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUPPLIERS ================= -->
+<section class="suppliers">
+  <div class="container">
+    <h2 class="section-title">Suppliers by region</h2>
+    <div class="supplier-list">
+      <div class="supplier-card">
+        <span class="flag">🇦🇪</span>
+        <h3>Arabic Emirates</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇩🇰</span>
+        <h3>Denmark</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇦🇺</span>
+        <h3>Australia</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇺🇸</span>
+        <h3>United States</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇫🇷</span>
+        <h3>France</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇷🇺</span>
+        <h3>Russia</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇦🇪</span>
+        <h3>Arabic Emirates</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇨🇳</span>
+        <h3>China</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇮🇹</span>
+        <h3>Italy</h3>
+      </div>
+      <div class="supplier-card">
+        <span class="flag">🇬🇧</span>
+        <h3>Great Britain</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-content">
+      <div class="newsletter-text">
+        <h3>Subscribe on our newsletter</h3>
+        <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="input-group">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+          <button type="submit" class="btn-subscribe">
+            <i class="fas fa-paper-plane"></i>
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">
+          <i class="fas fa-shopping-bag"></i>
+          <span>Brand</span>
+        </div>
+        <p>Best information about the company gies here but now lorem ipsum is</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Partnership</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For users</h4>
+        <ul>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get app</h4>
+        <ul>
+          <li><a href="#"><i class="fab fa-apple"></i> Download on the App Store</a></li>
+          <li><a href="#"><i class="fab fa-google-play"></i> GET IT ON Google Play</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© 2023 Ecommerce.</p>
+      <div class="footer-lang">
+        <select>
+          <option>English</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>Shopping Cart</h3>
+    <button class="cart-close" id="cartClose">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <strong>Total: $<span id="cartTotal">0.00</span></strong>
+    </div>
+    <button class="btn-checkout">Checkout</button>
+  </div>
+</div>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
